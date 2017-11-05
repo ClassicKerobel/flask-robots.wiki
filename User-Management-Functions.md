@@ -1,5 +1,5 @@
 # How To Use 
-This functions can be used by:
+These functions can be used by:
 1. Activating the virtualenv
 
 `. /venv/bin/activate`
